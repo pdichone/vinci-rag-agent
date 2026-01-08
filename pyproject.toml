@@ -1,0 +1,13 @@
+[project]
+name = "rag-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.75.0",
+    "chromadb>=1.4.0",
+    "openai>=2.14.0",
+    "python-dotenv>=1.2.1",
+    "sentence-transformers>=5.2.0",
+]
